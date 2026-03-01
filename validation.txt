@@ -1,2 +1,3 @@
 "Email and password validation logic" 
 "Added email validation logic" 
+"Added password validation logic" 
